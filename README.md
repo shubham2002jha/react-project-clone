@@ -1,0 +1,26 @@
+# Vibe - React Streaming Platform
+
+**Vibe** is a modern, responsive streaming platform built with **React**. It allows users to browse, search, and watch their favorite movies and TV shows in a sleek, intuitive interface.
+
+---
+
+## 🔥 Features
+
+- Fully **responsive UI** for desktop, tablet, and mobile.
+- Browse movies and TV shows by category (Trending, Must Watch, New Releases).
+- **Search functionality** to quickly find content.
+- Reusable **React components** for banners, cards, and footers.
+- **Dark-themed interface** with smooth animations.
+- Two-navbar layout:
+  - **Desktop:** Top navbar with logo + icons, bottom navbar with links.
+  - **Mobile:** Top navbar with toggleable navigation links.
+
+---
+
+## 💻 Technologies Used
+
+- **React** (JSX)
+- **Bootstrap 5**
+- **HTML 5**
+- **CSS / Inline Styling**
+- **JavaScript**
